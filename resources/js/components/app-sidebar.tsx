@@ -1,7 +1,19 @@
 import { Link } from '@inertiajs/react';
-import { BookOpen, FolderGit2, LayoutGrid } from 'lucide-react';
+import {
+    Bomb,
+    BookOpen,
+    CircleDot,
+    Dices,
+    FolderGit2,
+    Gem,
+    LayoutGrid,
+    Target,
+    TrendingUp,
+    Zap,
+} from 'lucide-react';
 import AppLogo from '@/components/app-logo';
 import { NavFooter } from '@/components/nav-footer';
+import { NavGames } from '@/components/nav-games';
 import { NavMain } from '@/components/nav-main';
 import { NavUser } from '@/components/nav-user';
 import {
@@ -21,6 +33,44 @@ const mainNavItems: NavItem[] = [
         title: 'Dashboard',
         href: dashboard(),
         icon: LayoutGrid,
+    },
+];
+
+const gameNavItems: NavItem[] = [
+    {
+        title: 'Dice',
+        href: '/games/dice',
+        icon: Dices,
+    },
+    {
+        title: 'Crash',
+        href: '/games/crash',
+        icon: TrendingUp,
+    },
+    {
+        title: 'Mines',
+        href: '/games/mines',
+        icon: Bomb,
+    },
+    {
+        title: 'Limbo',
+        href: '/games/limbo',
+        icon: Zap,
+    },
+    {
+        title: 'Keno',
+        href: '/games/keno',
+        icon: Target,
+    },
+    {
+        title: 'Plinko',
+        href: '/games/plinko',
+        icon: CircleDot,
+    },
+    {
+        title: 'Roulette',
+        href: '/games/roulette',
+        icon: Gem,
     },
 ];
 
@@ -54,6 +104,7 @@ export function AppSidebar() {
 
             <SidebarContent>
                 <NavMain items={mainNavItems} />
+                <NavGames items={gameNavItems} />
             </SidebarContent>
 
             <SidebarFooter>
